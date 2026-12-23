@@ -229,6 +229,8 @@ nmap <leader>w :obcommand editor:save-file<CR>
 
 The default leader key is `\` (backslash), matching Vim's default.
 
+To use space as the leader, unbind it first with `unmap <Space>`, then set `let mapleader = " "` (or `"<Space>"`).
+
 `<leader>` works in all mapping commands (`map`, `nmap`, `noremap`, `imap`, `vmap`, etc.) and is case-insensitive — `<Leader>`, `<LEADER>`, and `<leader>` all work.
 
 You can change the leader key mid-file — each `let mapleader` only affects mappings that come after it, matching Vim's behavior.
